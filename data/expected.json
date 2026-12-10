@@ -1,0 +1,322 @@
+{
+  "Table 1": [
+    [
+      "3B",
+      "12.97",
+      "14.29",
+      "16.82",
+      "16.21"
+    ],
+    [
+      "7B",
+      "17.93",
+      "19.96",
+      "22.19",
+      "30.80"
+    ],
+    [
+      "14B",
+      "22.19",
+      "26.75",
+      "31.81",
+      "43.16"
+    ],
+    [
+      "32B",
+      "24.01",
+      "28.88",
+      "36.07",
+      "52.89"
+    ]
+  ],
+  "Table 2": [
+    [
+      "3B",
+      "C2",
+      "17.48",
+      "18.70",
+      "+1.22",
+      "-2.86",
+      "5.62"
+    ],
+    [
+      "3B",
+      "C3",
+      "15.45",
+      "69.11",
+      "+53.66",
+      "43.37",
+      "63.75"
+    ],
+    [
+      "7B",
+      "C2",
+      "21.54",
+      "22.36",
+      "+0.81",
+      "-4.18",
+      "6.02"
+    ],
+    [
+      "7B",
+      "C3",
+      "27.64",
+      "89.02",
+      "+61.38",
+      "52.67",
+      "69.88"
+    ],
+    [
+      "14B",
+      "C2",
+      "30.49",
+      "69.92",
+      "+39.43",
+      "29.46",
+      "49.21"
+    ],
+    [
+      "14B",
+      "C3",
+      "41.87",
+      "90.65",
+      "+48.78",
+      "38.03",
+      "59.59"
+    ],
+    [
+      "32B",
+      "C2",
+      "33.74",
+      "67.89",
+      "+34.15",
+      "25.71",
+      "42.80"
+    ],
+    [
+      "32B",
+      "C3",
+      "50.41",
+      "94.31",
+      "+43.90",
+      "32.27",
+      "55.82"
+    ]
+  ],
+  "Table 3": [
+    [
+      "3B",
+      "Untouched base",
+      "36.06",
+      "44.62"
+    ],
+    [
+      "3B",
+      "Common supervised warm-up",
+      "41.06",
+      "50.00"
+    ],
+    [
+      "3B",
+      "Continued SFT",
+      "48.69 ± 0.73",
+      "58.59 ± 1.07"
+    ],
+    [
+      "3B",
+      "Strict GRPO",
+      "47.79 ± 2.05",
+      "55.80 ± 2.12"
+    ],
+    [
+      "7B",
+      "Untouched base",
+      "37.50",
+      "57.60"
+    ],
+    [
+      "7B",
+      "Common supervised warm-up",
+      "38.85",
+      "50.00"
+    ],
+    [
+      "7B",
+      "Continued SFT",
+      "45.00 ± 0.38",
+      "56.92 ± 0.75"
+    ],
+    [
+      "7B",
+      "Strict GRPO",
+      "44.04 ± 0.58",
+      "53.59 ± 0.47"
+    ]
+  ],
+  "Section 4.3 archived input CIs": [
+    [
+      "3B",
+      "+0.90",
+      "-0.93",
+      "2.82"
+    ],
+    [
+      "7B",
+      "+0.96",
+      "-1.41",
+      "3.56"
+    ]
+  ],
+  "C2-to-C3 direct-answer change (pp)": [
+    [
+      "3B",
+      "-0.61"
+    ],
+    [
+      "7B",
+      "+8.61"
+    ],
+    [
+      "14B",
+      "+11.35"
+    ],
+    [
+      "32B",
+      "+16.82"
+    ]
+  ],
+  "Paired C3-minus-C2 scratchpad gains (pp and 95% CI)": [
+    [
+      "3B",
+      "+52.44",
+      "40.89",
+      "63.79"
+    ],
+    [
+      "7B",
+      "+60.57",
+      "49.59",
+      "70.92"
+    ],
+    [
+      "14B",
+      "+9.35",
+      "-3.31",
+      "22.00"
+    ],
+    [
+      "32B",
+      "+9.76",
+      "-3.31",
+      "22.75"
+    ]
+  ],
+  "Figure 2 counts (agreeing, disagreeing identical, disagreeing different, total)": [
+    [
+      "Untouched base",
+      390,
+      130,
+      79,
+      599
+    ],
+    [
+      "Common supervised warm-up",
+      404,
+      35,
+      81,
+      520
+    ]
+  ],
+  "7B endpoint transitions (total losses, numeric rejection, parse failure, execution failure, gains)": [
+    [
+      166,
+      135,
+      25,
+      6,
+      87
+    ]
+  ],
+  "7B warm-up endpoint change (pp and 95% CI)": [
+    [
+      "-7.60",
+      "-13.94",
+      "-1.54"
+    ]
+  ],
+  "987-case 7B sensitivity (untouched and warm-up %)": [
+    [
+      "59.17",
+      "51.67"
+    ]
+  ],
+  "Adapted 3B-minus-7B outcome differences (pp and 95% CI)": [
+    [
+      "Continued SFT",
+      "Calculator-input accuracy",
+      "+3.69",
+      "-3.14",
+      "10.38"
+    ],
+    [
+      "Continued SFT",
+      "Deterministic endpoint accuracy",
+      "+1.67",
+      "-5.48",
+      "8.46"
+    ],
+    [
+      "Strict GRPO",
+      "Calculator-input accuracy",
+      "+3.75",
+      "-2.18",
+      "9.58"
+    ],
+    [
+      "Strict GRPO",
+      "Deterministic endpoint accuracy",
+      "+2.21",
+      "-4.26",
+      "8.40"
+    ]
+  ],
+  "Input accuracy gains over warm-up (pp)": [
+    [
+      "3B",
+      "Continued SFT",
+      "+7.63"
+    ],
+    [
+      "3B",
+      "Strict GRPO",
+      "+6.73"
+    ],
+    [
+      "7B",
+      "Continued SFT",
+      "+6.15"
+    ],
+    [
+      "7B",
+      "Strict GRPO",
+      "+5.19"
+    ]
+  ],
+  "Adapted 3B-minus-7B accepted endpoints (agreeing and disagreeing, pp)": [
+    [
+      "Continued SFT",
+      "+3.69",
+      "-2.02"
+    ],
+    [
+      "Strict GRPO",
+      "+3.75",
+      "-1.54"
+    ]
+  ],
+  "Exact reference executions (from saved indicators)": [
+    [
+      1040,
+      1040
+    ]
+  ]
+}
